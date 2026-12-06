@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OmniDash | Adir Mamou Portfolio (preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+:root{--bg:#0f172a;--card:#1e293b;--line:#334155;--mut:#94a3b8;--sky:#38bdf8;--vio:#8b5cf6;--pink:#ec4899;--grad:linear-gradient(135deg,#8b5cf6,#ec4899)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:#f8fafc;font-family:Inter,sans-serif;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.fix .k{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:#a78bfa;margin-top:10px;font-weight:700}.fix h3{margin:2px 0 0;font-size:1rem}.fix p{margin:2px 0 0;font-size:.9rem;color:#cbd5e1}.lessons{padding-left:18px;color:#cbd5e1;line-height:1.8;max-width:900px}</style>
+<style>
+/* nav */
+nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(15,23,42,.72);border-bottom:1px solid rgba(51,65,85,.6)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.back{font-size:.8rem;color:var(--mut);border:1px solid var(--line);padding:.35rem .9rem;border-radius:99px;white-space:nowrap}
+.back:hover{color:var(--sky);border-color:var(--sky)}
+.links{display:flex;gap:22px;font-size:.85rem;color:var(--mut);overflow-x:auto;scrollbar-width:none}
+.links a:hover{color:#fff}
+@media(max-width:720px){.links{display:none}}
+/* hero */
+.hero{position:relative;padding:84px 0 40px;text-align:center;overflow:hidden}
+.orb{position:absolute;border-radius:50%;filter:blur(90px);opacity:.35;z-index:0;animation:float 14s ease-in-out infinite}
+.o1{width:420px;height:420px;background:#8b5cf6;left:-100px;top:-80px}
+.o2{width:380px;height:380px;background:#ec4899;right:-80px;top:40px;animation-delay:-5s}
+.o3{width:300px;height:300px;background:#38bdf8;left:40%;top:260px;opacity:.18;animation-delay:-9s}
+@keyframes float{50%{transform:translate(30px,-26px) scale(1.08)}}
+.hero .wrap{position:relative;z-index:1}
+.pills{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:22px}
+.tag{font-size:.68rem;padding:.25rem .7rem;border-radius:99px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.t-v{background:rgba(139,92,246,.2);color:#c4b5fd}.t-p{background:rgba(236,72,153,.18);color:#f9a8d4}.t-s{background:rgba(56,189,248,.16);color:#7dd3fc}.t-e{background:rgba(16,185,129,.16);color:#6ee7b7}
+h1{font-size:clamp(2.6rem,7vw,5rem);font-weight:900;letter-spacing:-.03em;line-height:1.05}
+.gt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{max-width:760px;margin:20px auto 0;color:#cbd5e1;font-size:1.15rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:44px auto 0;max-width:1000px}
+.stat{background:rgba(30,41,59,.7);border:1px solid var(--line);border-radius:18px;padding:20px 14px;backdrop-filter:blur(6px)}
+.stat b{display:block;font-size:2rem;font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{font-size:.78rem;color:var(--mut)}
+/* sections */
+section{padding:72px 0}
+.eyebrow{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sky);font-weight:700;display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.eyebrow::before{content:"";height:3px;width:34px;background:var(--sky);border-radius:2px}
+h2{font-size:clamp(1.7rem,3.6vw,2.4rem);font-weight:800;letter-spacing:-.02em;margin-bottom:14px}
+.lead{color:var(--mut);max-width:700px;margin-bottom:34px}
+.rev{opacity:0;transform:translateY(24px);transition:.7s cubic-bezier(.2,.7,.2,1)}.rev.in{opacity:1;transform:none}
+.fix .k{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:#a78bfa;margin-top:10px;font-weight:700}.fix h3{margin:2px 0 0;font-size:1rem}.fix p{margin:2px 0 0;font-size:.9rem;color:#cbd5e1}.lessons{padding-left:18px;color:#cbd5e1;line-height:1.8;max-width:900px}</style>
+<style>
+/* demo */
+.frame{border-radius:18px;background:#0b1222;border:1px solid var(--line);box-shadow:0 0 0 1px rgba(139,92,246,.2),0 30px 90px -20px rgba(139,92,246,.45);overflow:hidden}
+.bar{display:flex;align-items:center;gap:8px;padding:11px 16px;background:#111a30;border-bottom:1px solid var(--line)}
+.bar i{width:11px;height:11px;border-radius:50%;background:#475569;display:block}
+.bar i:nth-child(1){background:#f87171}.bar i:nth-child(2){background:#fbbf24}.bar i:nth-child(3){background:#34d399}
+.bar small{margin-left:12px;font-family:'JetBrains Mono',monospace;font-size:.72rem;color:var(--mut);background:#0b1222;padding:3px 12px;border-radius:99px}
+video{display:block;width:100%;background:#000}
+.chap{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.chap button{font:600 .82rem Inter;color:#cbd5e1;background:var(--card);border:1px solid var(--line);padding:.55rem 1rem;border-radius:99px;cursor:pointer;transition:.2s}
+.chap button:hover{border-color:var(--vio);color:#fff;background:rgba(139,92,246,.18)}
+.note{font-size:.8rem;color:var(--mut);margin-top:14px}
+.note i{color:#34d399}
+/* problem */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;transition:.3s}
+.card:hover{transform:translateY(-4px);border-color:rgba(139,92,246,.55)}
+.card h3{font-size:1.15rem;margin-bottom:8px;display:flex;gap:12px;align-items:center}
+.card p,.card li{color:var(--mut);font-size:.95rem}
+.ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:1.05rem;flex:none}
+.bad .ico{background:rgba(248,113,113,.14);color:#fca5a5}.good .ico{background:rgba(52,211,153,.14);color:#6ee7b7}
+.cmp{margin-top:18px;display:grid;gap:10px}
+.rowbar{font-size:.8rem;color:#cbd5e1}
+.rowbar div{height:12px;border-radius:99px;margin-top:6px}
+.b1{width:100%;background:#f87171}.b2{width:1.6%;min-width:8px;background:var(--grad)}
+/* features */
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:18px}
+.feat .ico{background:rgba(139,92,246,.16);color:#c4b5fd;margin-bottom:16px}
+.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:26px}
+@media(max-width:760px){.shots{grid-template-columns:1fr}}
+.shot{border-radius:16px;border:1px solid var(--line);overflow:hidden;background:#fff;cursor:zoom-in}
+.shot img{width:100%;display:block;transition:.4s}.shot:hover img{transform:scale(1.03)}
+.shot figcaption{background:var(--card);padding:12px 16px;font-size:.82rem;color:var(--mut)}
+.shot figcaption b{color:#fff}
+#lb{display:none;position:fixed;inset:0;background:rgba(2,6,23,.92);z-index:99;align-items:center;justify-content:center;cursor:zoom-out}
+#lb.on{display:flex}#lb img{max-width:94vw;max-height:92vh;border-radius:12px}
+.fix .k{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:#a78bfa;margin-top:10px;font-weight:700}.fix h3{margin:2px 0 0;font-size:1rem}.fix p{margin:2px 0 0;font-size:.9rem;color:#cbd5e1}.lessons{padding-left:18px;color:#cbd5e1;line-height:1.8;max-width:900px}</style>
+<style>
+/* architecture */
+.arch{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:34px 22px;overflow-x:auto}
+.flow{display:flex;align-items:stretch;gap:0;min-width:900px}
+.node{flex:1;background:#0f172a;border:1px solid var(--line);border-radius:16px;padding:16px 12px;text-align:center;position:relative}
+.node i{font-size:1.4rem;margin-bottom:8px;display:block}
+.node b{font-size:.88rem;display:block}.node small{color:var(--mut);font-size:.72rem;line-height:1.3;display:block;margin-top:4px}
+.pipe{flex:0 0 46px;position:relative;align-self:center;height:2px;background:repeating-linear-gradient(90deg,#475569 0 6px,transparent 6px 12px)}
+.pipe::after{content:"";position:absolute;top:-4px;left:0;width:10px;height:10px;border-radius:50%;background:var(--pink);box-shadow:0 0 14px var(--pink);animation:go 2.2s linear infinite}
+.pipe:nth-child(4)::after{animation-delay:.4s}.pipe:nth-child(6)::after{animation-delay:.8s}.pipe:nth-child(8)::after{animation-delay:1.2s}
+@keyframes go{from{left:0;opacity:0}15%{opacity:1}85%{opacity:1}to{left:calc(100% - 10px);opacity:0}}
+.n-ui i{color:#7dd3fc}.n-api i{color:#6ee7b7}.n-ai i{color:#f9a8d4}.n-n8n i{color:#fdba74}.n-db i{color:#c4b5fd}
+.sec{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.sec span{font-size:.78rem;border:1px solid var(--line);border-radius:99px;padding:.35rem .9rem;color:#cbd5e1;background:#0f172a}
+.sec span i{color:var(--vio);margin-right:6px}
+/* build story */
+.tl{position:relative;margin-top:10px;padding-left:34px;display:grid;gap:18px}
+.tl::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--vio),var(--pink))}
+.step{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px}
+.step::before{content:attr(data-n);position:absolute;left:-34px;top:20px;width:24px;height:24px;border-radius:50%;background:var(--grad);font-size:.72rem;font-weight:800;display:grid;place-items:center}
+.step h3{font-size:1.05rem;margin-bottom:6px}.step p{color:var(--mut);font-size:.93rem}
+.ph{display:inline-block;font-size:.66rem;font-weight:700;color:#fbbf24;background:rgba(251,191,36,.12);border:1px dashed rgba(251,191,36,.5);padding:.1rem .55rem;border-radius:99px;margin-left:8px;vertical-align:middle}
+.cc{margin-top:26px;border-radius:18px;background:#0b1222;border:1px solid var(--line);padding:20px 22px;font-family:'JetBrains Mono',monospace;font-size:.8rem;color:#cbd5e1;overflow-x:auto}
+.cc .p{color:#c4b5fd}.cc .c{color:#64748b}.cc .g{color:#6ee7b7}
+/* stack */
+.stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.grp h3{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:.82rem;font-weight:600;background:#0f172a;border:1px solid var(--line);border-radius:10px;padding:.45rem .8rem;transition:.2s}
+.chip:hover{border-color:var(--sky);color:var(--sky)}
+.chip.q{border-style:dashed;color:#fbbf24;border-color:rgba(251,191,36,.5)}
+/* takeaways + footer */
+.final{text-align:center;background:linear-gradient(135deg,rgba(139,92,246,.16),rgba(236,72,153,.12));border:1px solid rgba(139,92,246,.4);border-radius:28px;padding:54px 24px}
+.final h2{margin-bottom:10px}.final p{color:#cbd5e1;max-width:620px;margin:0 auto 24px}
+.btn{display:inline-block;border:2px solid var(--sky);color:var(--sky);padding:.65rem 2rem;border-radius:99px;font-weight:700;transition:.3s}
+.btn:hover{background:var(--sky);color:var(--bg)}
+footer{text-align:center;color:#64748b;font-size:.8rem;padding:40px 0 50px}
+.banner{background:rgba(251,191,36,.1);border-bottom:1px dashed rgba(251,191,36,.5);color:#fcd34d;font-size:.8rem;text-align:center;padding:8px 14px}
+.fix .k{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:#a78bfa;margin-top:10px;font-weight:700}.fix h3{margin:2px 0 0;font-size:1rem}.fix p{margin:2px 0 0;font-size:.9rem;color:#cbd5e1}.lessons{padding-left:18px;color:#cbd5e1;line-height:1.8;max-width:900px}</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="back" href="index.html"><i class="fa-solid fa-arrow-left"></i> Back to Portfolio</a>
+<div class="links"><a href="#why">The Problem</a><a href="#features">Features</a><a href="#arch">Architecture</a><a href="#principles">Principles</a><a href="#build">How I Built It</a><a href="#broke">What Broke</a><a href="#stack">Tech Stack</a></div>
+</div></nav>
+
+<header class="hero" id="top">
+<div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+<div class="wrap">
+<div class="pills"><span class="tag t-v">AI Platform</span><span class="tag t-p">Gemini</span><span class="tag t-s">FastAPI</span><span class="tag t-s">Next.js</span><span class="tag t-e">n8n</span><span class="tag t-v">Built with Claude Code</span></div>
+<h1>Omni<span class="gt">Dash</span></h1>
+<p class="sub">An AI-powered BI platform I built from scratch. Anyone in the company describes what they need in plain language and gets a complete, shareable dashboard or report in under a minute, straight from the data warehouse.</p>
+<div class="stats">
+<div class="stat"><b data-to="60" data-pre="30–" data-suf="s">30–60s</b><span>to build a dashboard<br>(was 2–3 days)</span></div>
+<div class="stat"><b data-to="50" data-suf="+">50+</b><span>daily users, from team leads<br>to the CEO, plus customers</span></div>
+<div class="stat"><b data-to="50">50</b><span>live dashboards<br>and reports</span></div>
+<div class="stat"><b data-to="4" data-suf=" mo">4 mo</b><span>built end to end<br>with Claude Code</span></div>
+</div>
+</div></header>
+
+<section id="why"><div class="wrap rev">
+<div class="eyebrow">The problem</div>
+<h2>From a two-day ticket to a one-minute question</h2>
+<p class="lead">Building a dashboard took two to three days and depended on a licensed BI tool. I wanted anyone in the company to get answers from the data on their own.</p>
+<div class="two">
+<div class="card bad"><h3><span class="ico"><i class="fa-solid fa-hourglass-half"></i></span>Before</h3>
+<p>Request a dashboard, wait 2–3 days for a developer to model, query and design it in a licensed BI tool.</p>
+<div class="cmp"><div class="rowbar">Dashboard turnaround: 2–3 days<div class="b1"></div></div></div></div>
+<div class="card good"><h3><span class="ico"><i class="fa-solid fa-bolt"></i></span>With OmniDash</h3>
+<p>Type the request in Hebrew or English. The platform maps it to an approved query, builds the charts and tables, and the user keeps refining by chat.</p>
+<div class="cmp"><div class="rowbar">Dashboard turnaround: 30–60 seconds<div class="b2"></div></div></div></div>
+</div>
+<p class="note" style="margin-top:18px"><i class="fa-solid fa-circle-info"></i> OmniDash replaced Looker in production. Licensing cost avoided is estimated at $50K+ per year.</p>
+</div></section>
+
+<section id="features"><div class="wrap rev">
+<div class="eyebrow">What it does</div>
+<h2>More than a chat box</h2>
+<div class="grid3">
+<div class="card feat"><div class="ico"><i class="fa-solid fa-message"></i></div><h3>Natural language to dashboard</h3><p>Describes KPI cards, trend charts and tables in one prompt. Gemini maps it to an approved query template, runs it on the warehouse and renders the result.</p></div>
+<div class="card feat"><div class="ico"><i class="fa-solid fa-sliders"></i></div><h3>Conversational editing</h3><p>"Remove the table", "turn it into a bar chart". Edits apply in about 10 seconds without touching a single setting.</p></div>
+<div class="card feat"><div class="ico"><i class="fa-solid fa-robot"></i></div><h3>AI chatbot on every dashboard</h3><p>Ask questions about the numbers on screen and get an explanation. The bot is scoped to that dashboard only.</p></div>
+<div class="card feat"><div class="ico"><i class="fa-solid fa-file-invoice"></i></div><h3>Report builder</h3><p>Generates full reports with Hebrew headers and formatted numbers, with PDF and Excel export.</p></div>
+<div class="card feat"><div class="ico"><i class="fa-solid fa-user-shield"></i></div><h3>Security and governance</h3><p>Google sign-in, role-based access (Viewer, Editor, Admin) and controlled data export.</p></div>
+<div class="card feat"><div class="ico"><i class="fa-solid fa-share-nodes"></i></div><h3>Save, share, collaborate</h3><p>One click saves a dashboard and shares it with the team. Hebrew RTL, English and dark mode built in.</p></div>
+</div>
+<div class="shots"><figure class="shot" style="grid-column:1/-1"><img src="images/omnidash/dashboard-status.jpg" alt="Daily status dashboard"><figcaption><b>A generated dashboard</b> · KPI cards, goal gauges, charts and tables, all in one page. Values blurred.</figcaption></figure></div>
+</div></section>
+
+<section id="arch"><div class="wrap rev">
+<div class="eyebrow">Under the hood</div>
+<h2>Architecture</h2>
+<p class="lead">A request travels from the browser to the model and back to the warehouse, and returns as a finished dashboard.</p>
+<div class="arch">
+<div class="flow">
+<div class="node n-ui"><i class="fa-solid fa-display"></i><b>Next.js</b><small>Dashboards, editor,<br>RTL and dark mode</small></div><div class="pipe"></div>
+<div class="node n-api"><i class="fa-solid fa-server"></i><b>FastAPI</b><small>Python backend,<br>auth and roles</small></div><div class="pipe"></div>
+<div class="node n-ai"><i class="fa-solid fa-brain"></i><b>Gemini</b><small>Natural language to<br>approved queries (RAG)</small></div><div class="pipe"></div>
+<div class="node n-n8n"><i class="fa-solid fa-diagram-project"></i><b>n8n webhooks</b><small>Secure bridge<br>to the data</small></div><div class="pipe"></div>
+<div class="node n-db"><i class="fa-solid fa-database"></i><b>Company DWH</b><small>Single source<br>of truth</small></div>
+</div></div>
+<div class="sec">
+<span><i class="fa-solid fa-lock"></i>Role-based access: Viewer · Editor · Admin</span>
+<span><i class="fa-brands fa-google"></i>Google sign-in</span>
+<span><i class="fa-solid fa-comment-slash"></i>Chatbot scoped per dashboard</span>
+<span><i class="fa-solid fa-shield-halved"></i>Zero Trust access</span>
+<span><i class="fa-solid fa-scroll"></i>Full audit log</span>
+<span><i class="fa-solid fa-user-secret"></i>Only aggregated data reaches the model</span>
+<span><i class="fa-solid fa-file-export"></i>Export with formula injection protection</span>
+</div>
+</div></section>
+
+<section id="principles"><div class="wrap rev"><div class="eyebrow">Design principles</div><h2>AI with clear boundaries</h2><p class="lead">The rules I set before writing the first line, so the AI stays useful and trustworthy.</p><div class="grid3" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr))"><div class="card feat"><div class="ico"><i class="fa-solid fa-ban"></i></div><h3>No free SQL</h3><p>Every answer comes from an approved template. When none fits, the system says it does not know.</p></div><div class="card feat"><div class="ico"><i class="fa-solid fa-equals"></i></div><h3>One metric, one number</h3><p>The same metric shows the same figure on the card, the chart, the chat and the PDF.</p></div><div class="card feat"><div class="ico"><i class="fa-solid fa-user-secret"></i></div><h3>Aggregates only</h3><p>Only aggregated data is sent to the model, never identifying fields.</p></div><div class="card feat"><div class="ico"><i class="fa-solid fa-circle-check"></i></div><h3>No success without proof</h3><p>The system never tells a user an action worked unless the confirmation comes from what actually changed.</p></div></div></div></section>
+<section id="build"><div class="wrap rev">
+<div class="eyebrow">The story</div>
+<h2>How I built it with Claude Code</h2>
+<p class="lead">I own the product, the architecture and the requirements. Claude Code writes the code with me. I review every change, fix what is wrong and make sure I understand each part.</p>
+<div class="tl">
+<div class="step" data-n="1"><h3>Start from the problem</h3><p>Dashboards took two to three days each and depended on a licensed BI tool. I set the rules first: approved query templates only, one metric one number, and only aggregated data to the model.</p></div>
+<div class="step" data-n="2"><h3>Build with Claude Code</h3><p>About four months of building end to end with parallel Claude Code agents, each in its own git worktree, coordinated through a shared file.</p></div>
+<div class="step" data-n="3"><h3>Connect real data safely</h3><p>Connected the warehouse through n8n webhooks and built roles, permissions and an audit log so each user sees only what they should.</p></div>
+<div class="step" data-n="4"><h3>Test, break, fix</h3><p>An automated evaluation suite with an accuracy target acts as a quality gate in CI, and every change is reviewed before merge with a one-step rollback. See what broke below.</p></div>
+<div class="step" data-n="5"><h3>Roll out and measure</h3><p>Trained users across the company and replaced Looker in production. Today it serves 50+ people and customers every day.</p></div>
+</div>
+<div class="cc"><span class="c"># how I work with Claude Code</span><br><span class="p">$</span> claude <span class="c">"add a chatbot scoped to a single dashboard"</span><br><span class="c"># parallel agents · one git worktree each · a shared coordination file</span><br><span class="c"># every MR reviewed by two independent tools</span><br><span class="g">✓</span> <span class="c">plan reviewed · code reviewed · tested · merged by me</span></div>
+</div></section>
+
+<section id="broke"><div class="wrap rev"><div class="eyebrow">Real problems</div><h2>What broke along the way, and how I fixed it</h2><p class="lead">Building with AI does not mean it works the first time. These are real issues from production and what caused each one.</p><div class="grid3 fixes" style="grid-template-columns:repeat(auto-fit,minmax(290px,1fr))"><div class="card fix"><div class="k">Broke</div><h3>Google sign-in failed now and then with an invalid token</h3><div class="k">Real cause</div><p>One second of clock drift between the server and Google</p><div class="k">Fix</div><p>A 10-second clock tolerance in token validation</p></div><div class="card fix"><div class="k">Broke</div><h3>Scheduled dashboard refresh never ran</h3><div class="k">Real cause</div><p>The worker had separate settings and never received the data-source connection</p><div class="k">Fix</div><p>Unified configuration and a connection check when the worker starts</p></div><div class="card fix"><div class="k">Broke</div><h3>A dashboard target showed a stale value after a release</h3><div class="k">Real cause</div><p>The content import did not run during release, and the target came from a table that did not know the team target</p><div class="k">Fix</div><p>The import became a fixed release step, and SQL now computes the target from the correct source</p></div><div class="card fix"><div class="k">Broke</div><h3>Content import overwrote edits users made in production</h3><div class="k">Real cause</div><p>The import did not know what changed on the server since the last import</p><div class="k">Fix</div><p>Compare to the last imported version. An edited dashboard is skipped and reported, with an explicit force flag</p></div><div class="card fix"><div class="k">Broke</div><h3>False warning “only N rows loaded” on KPI cards</h3><div class="k">Real cause</div><p>A query ending in LIMIT 1 returned one row and was flagged as truncated</p><div class="k">Fix</div><p>With a large LIMIT, run n+1 and flag only if more rows really came back</p></div><div class="card fix"><div class="k">Broke</div><h3>Hebrew appeared reversed in Gmail</h3><div class="k">Real cause</div><p>Gmail strips the dir attribute</p><div class="k">Fix</div><p>Inline text direction on every Hebrew element and direction marks around addresses</p></div><div class="card fix"><div class="k">Broke</div><h3>Columns vanished from a report</h3><div class="k">Real cause</div><p>A privacy filter hid columns by words in their names, even when the content was counts</p><div class="k">Fix</div><p>Neutral internal names, with the user-facing header defined in the report</p></div><div class="card fix"><div class="k">Broke</div><h3>CSV files opened garbled for recipients</h3><div class="k">Real cause</div><p>Encoding and separators did not match the recipient’s software</p><div class="k">Fix</div><p>Moved to a formatted Excel file</p></div><div class="card fix"><div class="k">Broke</div><h3>Possible malicious formulas in exported files</h3><div class="k">Real cause</div><p>Cells starting with =, +, - or @</p><div class="k">Fix</div><p>Formulas neutralised in every exported cell</p></div></div><h3 style="margin:34px 0 10px">Lessons I took from it</h3><ul class="lessons"><li>Root cause first, then the fix. Almost every bug looked like something else at first: a “settings problem” that was a clock, a “memory problem” that was a small plan.</li><li>Releases should be boring: a written runbook, clear stop rules, one-step rollback and before/after checks.</li><li>Content and software are different things. Edits users make in production are data, and code must never silently overwrite them.</li><li>Email is a hostile environment. Every mail client strips something different, so test with a real send.</li></ul></div></section>
+<section id="stack"><div class="wrap rev">
+<div class="eyebrow">Toolbox</div>
+<h2>Everything I used along the way</h2>
+<div class="stack">
+<div class="card grp"><h3>AI</h3><div class="chips"><span class="chip">Claude Code</span><span class="chip">Gemini SDK</span><span class="chip">RAG · pgvector</span><span class="chip">Prompt engineering</span><span class="chip">Automated eval suite</span><span class="chip">MCP server</span><span class="chip">OAuth 2.1 · PKCE</span></div></div>
+<div class="card grp"><h3>Backend</h3><div class="chips"><span class="chip">Python 3.12</span><span class="chip">FastAPI</span><span class="chip">Pydantic</span><span class="chip">SQLAlchemy</span><span class="chip">PostgreSQL</span><span class="chip">Redis</span><span class="chip">Alembic</span><span class="chip">Playwright (PDF)</span></div></div>
+<div class="card grp"><h3>Frontend</h3><div class="chips"><span class="chip">Next.js</span><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Tailwind</span><span class="chip">ECharts</span><span class="chip">next-intl</span><span class="chip">Hebrew RTL</span><span class="chip">Dark mode</span></div></div>
+<div class="card grp"><h3>Data and automation</h3><div class="chips"><span class="chip">n8n webhooks</span><span class="chip">Data Warehouse</span><span class="chip">ETL</span><span class="chip">Scheduled reports by email</span><span class="chip">PDF · Excel export</span></div></div>
+<div class="card grp"><h3>Dev workflow</h3><div class="chips"><span class="chip">Claude Code agents</span><span class="chip">Git worktrees</span><span class="chip">Docker</span><span class="chip">CI/CD</span><span class="chip">Vitest · Playwright</span><span class="chip">ruff · mypy · ESLint</span></div></div>
+</div>
+
+</div></section>
+
+<section><div class="wrap rev">
+<div class="final">
+<h2>Want to see it live?</h2>
+<p>I would be glad to walk you through OmniDash, the architecture and how I work with AI coding tools.</p>
+<a class="btn" href="index.html#contact">GET IN TOUCH</a>
+</div></div></section>
+<footer>© 2026 Adir Mamou · Data &amp; AI Portfolio</footer>
+
+<div id="lb"><img alt=""></div>
+<script>
+// reveal on scroll
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+document.querySelectorAll('.rev').forEach(function(el){io.observe(el)});
+// chapter buttons
+var v=document.getElementById('vid');
+document.querySelectorAll('#chap button').forEach(function(b){b.onclick=function(){try{v.currentTime=+b.dataset.t;v.play().catch(function(){})}catch(e){}}});
+// lightbox
+var lb=document.getElementById('lb'),li=lb.querySelector('img');
+document.querySelectorAll('.shot').forEach(function(s){s.onclick=function(){li.src=s.querySelector('img').src;lb.classList.add('on')}});
+lb.onclick=function(){lb.classList.remove('on')};
+</script>
+</body>
+</html>

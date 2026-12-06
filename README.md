@@ -15,6 +15,10 @@ Data Analyst and SQL Developer with 2 years of experience delivering valuable in
 
 ## 🚀 Featured Experience & Projects
 
+### 0. OmniDash: AI-Powered BI Platform
+* **Overview:** Built from scratch with Claude Code. Users describe a dashboard in plain Hebrew or English and get it in 30-60 seconds instead of 2-3 days. Used daily by 50+ people, from team leads to the CEO.
+* **Technical Details:** FastAPI, Next.js, Gemini SDK with RAG over approved query templates, MCP server, role-based access, n8n webhooks to the data warehouse. Live page: `omnidash-project.html`.
+
 ### 1. Customer Success Management (CSM) Dashboard
 * **Overview:** Delivered a high-impact dashboard in Looker Studio, used daily by executive and operational leadership to drive strategy.
 * **Technical Details:** Designed the solution end-to-end using Data Lakes architecture, complex SQL stored procedures, and comprehensive data cleansing.
