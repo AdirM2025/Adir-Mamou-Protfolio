@@ -137,11 +137,11 @@ footer{text-align:center;color:#64748b;font-size:.8rem;padding:40px 0 50px}
 <header class="hero" id="top">
 <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
 <div class="wrap">
-<div class="pills"><span class="tag t-v">AI Platform</span><span class="tag t-p">Gemini</span><span class="tag t-s">FastAPI</span><span class="tag t-s">Next.js</span><span class="tag t-e">n8n</span><span class="tag t-v">Built with Claude Code</span></div>
+<div class="pills"><span class="tag t-v">AI Platform</span><span class="tag t-p">Gemini</span><span class="tag t-p">RAG</span><span class="tag t-p">MCP</span><span class="tag t-s">FastAPI</span><span class="tag t-s">Next.js</span><span class="tag t-e">n8n</span><span class="tag t-v">Built with Claude Code</span></div>
 <h1>Omni<span class="gt">Dash</span></h1>
 <p class="sub">An AI-powered BI platform I built from scratch. Anyone in the company describes what they need in plain language and gets a complete, shareable dashboard or report in under a minute, straight from the data warehouse.</p>
 <div class="stats">
-<div class="stat"><b data-to="60" data-pre="30–" data-suf="s">30–60s</b><span>to build a dashboard<br>(was 2–3 days)</span></div>
+<div class="stat"><b data-to="60" data-pre="30–" data-suf="s">30–60s</b><span>to build a dashboard<br>(was 4+ days)</span></div>
 <div class="stat"><b data-to="50" data-suf="+">50+</b><span>daily users, from team leads<br>to the CEO, plus customers</span></div>
 <div class="stat"><b data-to="50">50</b><span>live dashboards<br>and reports</span></div>
 <div class="stat"><b data-to="4" data-suf=" mo">4 mo</b><span>built end to end<br>with Claude Code</span></div>
@@ -150,12 +150,12 @@ footer{text-align:center;color:#64748b;font-size:.8rem;padding:40px 0 50px}
 
 <section id="why"><div class="wrap rev">
 <div class="eyebrow">The problem</div>
-<h2>From a two-day ticket to a one-minute question</h2>
-<p class="lead">Building a dashboard took two to three days and depended on a licensed BI tool. I wanted anyone in the company to get answers from the data on their own.</p>
+<h2>From a four-day ticket to a one-minute question</h2>
+<p class="lead">Building a dashboard took four days or more and depended on a licensed BI tool. I wanted anyone in the company to get answers from the data on their own.</p>
 <div class="two">
 <div class="card bad"><h3><span class="ico"><i class="fa-solid fa-hourglass-half"></i></span>Before</h3>
-<p>Request a dashboard, wait 2–3 days for a developer to model, query and design it in a licensed BI tool.</p>
-<div class="cmp"><div class="rowbar">Dashboard turnaround: 2–3 days<div class="b1"></div></div></div></div>
+<p>Request a dashboard, wait 4+ days for a developer to model, query and design it in a licensed BI tool.</p>
+<div class="cmp"><div class="rowbar">Dashboard turnaround: 4+ days<div class="b1"></div></div></div></div>
 <div class="card good"><h3><span class="ico"><i class="fa-solid fa-bolt"></i></span>With OmniDash</h3>
 <p>Type the request in Hebrew or English. The platform maps it to an approved query, builds the charts and tables, and the user keeps refining by chat.</p>
 <div class="cmp"><div class="rowbar">Dashboard turnaround: 30–60 seconds<div class="b2"></div></div></div></div>
@@ -206,7 +206,7 @@ footer{text-align:center;color:#64748b;font-size:.8rem;padding:40px 0 50px}
 <h2>How I built it with Claude Code</h2>
 <p class="lead">I own the product, the architecture and the requirements. Claude Code writes the code with me. I review every change, fix what is wrong and make sure I understand each part.</p>
 <div class="tl">
-<div class="step" data-n="1"><h3>Start from the problem</h3><p>Dashboards took two to three days each and depended on a licensed BI tool. I set the rules first: approved query templates only, one metric one number, and only aggregated data to the model.</p></div>
+<div class="step" data-n="1"><h3>Start from the problem</h3><p>Dashboards took four days or more each and depended on a licensed BI tool. I set the rules first: approved query templates only, one metric one number, and only aggregated data to the model.</p></div>
 <div class="step" data-n="2"><h3>Build with Claude Code</h3><p>About four months of building end to end with parallel Claude Code agents, each in its own git worktree, coordinated through a shared file.</p></div>
 <div class="step" data-n="3"><h3>Connect real data safely</h3><p>Connected the warehouse through n8n webhooks and built roles, permissions and an audit log so each user sees only what they should.</p></div>
 <div class="step" data-n="4"><h3>Test, break, fix</h3><p>An automated evaluation suite with an accuracy target acts as a quality gate in CI, and every change is reviewed before merge with a one-step rollback. See what broke below.</p></div>

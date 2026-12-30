@@ -1,14 +1,16 @@
 # Hi there, I'm Adir Mamou 👋
-### Data Analyst | SQL & ETL Developer 
+### AI Developer & Data Analyst 
 
 Data Analyst and SQL Developer with 2 years of experience delivering valuable insights to optimize strategic business decisions. I specialize in managing large-scale datasets, building end-to-end ETL processes, and developing interactive BI dashboards to drive organizational efficiency. I am a proactive problem-solver with a strong ability to learn new technologies and deliver results in fast-paced environments.
 
 ---
 
 ## 🛠 Tech Stack & Expertise
+* **AI:** LLMs (Gemini, Claude), RAG, AI Agents, MCP, Prompt Engineering, n8n, Claude Code
+* **Development:** Python, FastAPI, Next.js, React, TypeScript, Docker, CI/CD
 * **Databases:** MSSQL, PostgreSQL, MySQL
 * **ETL & Data Architecture:** SSIS, Airbyte, Data Lakes
-* **BI & Visualization:** Looker Studio, SSRS, Excel
+* **BI & Visualization:** Power BI, Looker Studio, SSRS, Excel
 * **Languages & Skills:** Complex SQL Queries, Stored Procedures, Fraud Prevention, Data Cleansing
 
 ---
@@ -16,7 +18,7 @@ Data Analyst and SQL Developer with 2 years of experience delivering valuable in
 ## 🚀 Featured Experience & Projects
 
 ### 0. OmniDash: AI-Powered BI Platform
-* **Overview:** Built from scratch with Claude Code. Users describe a dashboard in plain Hebrew or English and get it in 30-60 seconds instead of 2-3 days. Used daily by 50+ people, from team leads to the CEO.
+* **Overview:** Built from scratch with Claude Code. Users describe a dashboard in plain Hebrew or English and get it in 30-60 seconds instead of 4+ days. Used daily by 50+ people, from team leads to the CEO.
 * **Technical Details:** FastAPI, Next.js, Gemini SDK with RAG over approved query templates, MCP server, role-based access, n8n webhooks to the data warehouse. Live page: `omnidash-project.html`.
 
 ### 1. Customer Success Management (CSM) Dashboard
