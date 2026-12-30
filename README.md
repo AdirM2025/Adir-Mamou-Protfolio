@@ -38,6 +38,12 @@ AI Developer and Data Analyst who takes AI products from idea to production. Sin
 
 ---
 
+## 💡 Personal AI Projects
+* **Construction Business Management System** (live): cut Excel work from a full workday to under an hour. TypeScript, React, Hono, Cloudflare Workers, D1, R2, Workers AI, Claude Code.
+* **Nail Studio Booking App** (live): 30+ appointments booked in its first month, with 24/7 self-booking and automated reminders. JavaScript, Cloudflare Workers, D1, Web Push, Claude Code.
+
+---
+
 ## 🛡 Fraud Prevention & Operational Optimization
 * **Fraud Analytics:** Implemented advanced SQL-based analytics to identify suspicious activity and strengthen fraud prevention measures.
 * **Cost Reduction:** Optimized routing logic and provider prefixes using SQL and Linux, delivering measurable cost reductions and improved efficiency.

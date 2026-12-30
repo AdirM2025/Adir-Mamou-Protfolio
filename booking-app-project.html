@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en" style="scroll-behavior: smooth;">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nail Studio Booking App | Adir Mamou</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<style>
+body { background-color:#0f172a; color:#f8fafc; font-family:'Inter',sans-serif; }
+.tag { font-size:0.7rem; padding:0.2rem 0.6rem; border-radius:9999px; font-weight:bold; text-transform:uppercase; }
+.card { background:#1e293b; border:1px solid #334155; border-radius:1rem; padding:1.5rem; }
+.shot { display:block; width:100%; cursor:zoom-in; }
+.shot img { display:block; width:100%; }
+.wide .shot img { border-radius:0.75rem; border:1px solid #334155; }
+.screen .shot img { border-radius:1.25rem; }
+figcaption { color:#94a3b8; font-size:0.85rem; margin-top:0.6rem; text-align:center; }
+dialog { background:transparent; border:0; padding:0; max-width:96vw; max-height:96vh; }
+dialog::backdrop { background:rgba(0,0,0,0.9); }
+dialog img { max-width:96vw; max-height:92vh; cursor:zoom-out; }
+</style>
+</head>
+<body class="max-w-5xl mx-auto px-6 py-10">
+<nav class="mb-12"><a href="index.html" class="text-slate-400 hover:text-sky-400 text-sm font-semibold"><i class="fa-solid fa-arrow-left text-xs"></i> Back to Portfolio</a></nav>
+<header class="mb-12">
+<div class="flex flex-wrap gap-2 mb-5">
+<span class="tag bg-amber-500/20 text-amber-400">PERSONAL PROJECT</span>
+<span class="tag bg-rose-500/20 text-rose-400">BOOKING APP</span>
+<span class="tag bg-sky-500/20 text-sky-400">JAVASCRIPT</span>
+<span class="tag bg-emerald-500/20 text-emerald-400">CLOUDFLARE</span>
+</div>
+<h1 class="text-4xl md:text-5xl font-extrabold mb-4">Nail Studio Booking App</h1>
+<p class="text-slate-300 text-lg leading-relaxed max-w-3xl">A mobile booking app for a one-person nail studio. Clients pick a time on their own, around the clock, and the owner approves requests and runs the diary from a phone.</p>
+</header>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-16">
+<div class="card text-center"><b class="block text-3xl font-extrabold text-sky-400 mb-1">30+</b><span class="text-slate-400 text-sm">appointments booked in the first month</span></div>
+<div class="card text-center"><b class="block text-3xl font-extrabold text-sky-400 mb-1">5+ hours</b><span class="text-slate-400 text-sm">of scheduling saved, estimated</span></div>
+<div class="card text-center"><b class="block text-3xl font-extrabold text-sky-400 mb-1">24/7</b><span class="text-slate-400 text-sm">client self-booking</span></div>
+</div>
+<section class="mb-16">
+<h2 class="text-2xl font-bold mb-6 flex items-center gap-4"><span class="h-1 w-10 bg-sky-500"></span> The Problem</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="card"><h3 class="font-bold text-rose-400 mb-2">Before</h3><p class="text-slate-400 leading-relaxed">Every appointment was arranged by hand, taking 10 to 15 minutes of back and forth for each booking.</p></div>
+<div class="card"><h3 class="font-bold text-emerald-400 mb-2">After</h3><p class="text-slate-400 leading-relaxed">Clients choose a treatment and a free slot themselves. Confirmations, reminders and calendar sync are automated.</p></div>
+</div>
+</section>
+<section class="mb-16">
+<h2 class="text-2xl font-bold mb-6 flex items-center gap-4"><span class="h-1 w-10 bg-sky-500"></span> What It Does</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<div class="card"><i class="fa-solid fa-calendar-plus text-sky-400 mb-3 text-xl"></i><h3 class="font-bold mb-2">Self-service booking</h3><p class="text-slate-400 text-sm leading-relaxed">Clients book, reschedule or cancel their own appointments.</p></div>
+<div class="card"><i class="fa-solid fa-bell text-sky-400 mb-3 text-xl"></i><h3 class="font-bold mb-2">Approval requests</h3><p class="text-slate-400 text-sm leading-relaxed">New requests arrive with a notification, to approve or decline in one tap.</p></div>
+<div class="card"><i class="fa-solid fa-calendar-days text-sky-400 mb-3 text-xl"></i><h3 class="font-bold mb-2">Diary</h3><p class="text-slate-400 text-sm leading-relaxed">A monthly calendar and a day view with free slots, appointments and breaks.</p></div>
+<div class="card"><i class="fa-solid fa-clock text-sky-400 mb-3 text-xl"></i><h3 class="font-bold mb-2">Availability</h3><p class="text-slate-400 text-sm leading-relaxed">Weekly working hours, daily breaks, vacations and half days.</p></div>
+<div class="card"><i class="fa-solid fa-rotate text-sky-400 mb-3 text-xl"></i><h3 class="font-bold mb-2">Calendar sync</h3><p class="text-slate-400 text-sm leading-relaxed">Appointments sync with Google and iCloud calendars.</p></div>
+<div class="card"><i class="fa-solid fa-tags text-sky-400 mb-3 text-xl"></i><h3 class="font-bold mb-2">Price list and balances</h3><p class="text-slate-400 text-sm leading-relaxed">Treatment prices and durations, and tracking of open payments.</p></div>
+</div>
+</section>
+<section class="mb-16">
+<h2 class="text-2xl font-bold mb-6 flex items-center gap-4"><span class="h-1 w-10 bg-sky-500"></span> Screens</h2>
+<div class="screen grid grid-cols-2 md:grid-cols-3 gap-6">
+<figure class=""><button type="button" class="shot" aria-label="Enlarge: Client: home screen"><img src="images/booking/home.webp" alt="Client: home screen" loading="lazy"></button><figcaption>Client: home screen</figcaption></figure>
+<figure class=""><button type="button" class="shot" aria-label="Enlarge: Client: my appointments"><img src="images/booking/my-appointments.webp" alt="Client: my appointments" loading="lazy"></button><figcaption>Client: my appointments</figcaption></figure>
+<figure class=""><button type="button" class="shot" aria-label="Enlarge: Owner: requests to approve"><img src="images/booking/requests.webp" alt="Owner: requests to approve" loading="lazy"></button><figcaption>Owner: requests to approve</figcaption></figure>
+<figure class=""><button type="button" class="shot" aria-label="Enlarge: Owner: diary"><img src="images/booking/diary.webp" alt="Owner: diary" loading="lazy"></button><figcaption>Owner: diary</figcaption></figure>
+<figure class=""><button type="button" class="shot" aria-label="Enlarge: Owner: availability"><img src="images/booking/availability.webp" alt="Owner: availability" loading="lazy"></button><figcaption>Owner: availability</figcaption></figure>
+</div>
+<p class="text-slate-500 text-xs mt-6 text-center">Appointments shown are demo data. The business name has been replaced.</p>
+</section>
+<section class="mb-16">
+<h2 class="text-2xl font-bold mb-6 flex items-center gap-4"><span class="h-1 w-10 bg-sky-500"></span> Security and Reliability</h2>
+<ul class="card space-y-3 text-slate-300">
+<li class="flex gap-3"><i class="fa-solid fa-shield-halved text-emerald-400 mt-1"></i><span>Password-protected admin area</span></li>
+<li class="flex gap-3"><i class="fa-solid fa-shield-halved text-emerald-400 mt-1"></i><span>Request rate limiting</span></li>
+</ul>
+</section>
+<section class="mb-16">
+<h2 class="text-2xl font-bold mb-6 flex items-center gap-4"><span class="h-1 w-10 bg-sky-500"></span> Tech Stack</h2>
+<div class="flex flex-wrap gap-2">
+<span class="border border-slate-700 bg-slate-800 px-3 py-1.5 rounded-lg text-sm">JavaScript</span>
+<span class="border border-slate-700 bg-slate-800 px-3 py-1.5 rounded-lg text-sm">Cloudflare Workers</span>
+<span class="border border-slate-700 bg-slate-800 px-3 py-1.5 rounded-lg text-sm">D1</span>
+<span class="border border-slate-700 bg-slate-800 px-3 py-1.5 rounded-lg text-sm">Web Push</span>
+<span class="border border-slate-700 bg-slate-800 px-3 py-1.5 rounded-lg text-sm">Google / iCloud Calendar</span>
+<span class="border border-slate-700 bg-slate-800 px-3 py-1.5 rounded-lg text-sm">Claude Code</span>
+</div>
+</section>
+<footer class="text-center text-slate-600 text-sm border-t border-slate-800 pt-8">&copy; 2026 Adir Mamou &mdash; Data &amp; AI Portfolio</footer>
+<dialog id="zoom"><img alt=""></dialog>
+<script>
+const z=document.getElementById('zoom'),zi=z.querySelector('img');
+document.querySelectorAll('.shot').forEach(b=>b.addEventListener('click',()=>{const i=b.querySelector('img');zi.src=i.src;zi.alt=i.alt;z.showModal();}));
+z.addEventListener('click',()=>z.close());
+</script>
+</body>
+</html>
