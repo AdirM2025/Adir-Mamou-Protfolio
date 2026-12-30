@@ -13,7 +13,7 @@ body { background-color:#0f172a; color:#f8fafc; font-family:'Inter',sans-serif; 
 .shot { display:block; width:100%; cursor:zoom-in; }
 .shot img { display:block; width:100%; }
 .wide .shot img { border-radius:0.75rem; border:1px solid #334155; }
-.screen .shot img { border-radius:1.25rem; border:1px solid #334155; }
+.screen .shot img { border-radius:1.25rem; }
 figcaption { color:#94a3b8; font-size:0.85rem; margin-top:0.6rem; text-align:center; }
 dialog { background:transparent; border:0; padding:0; max-width:96vw; max-height:96vh; }
 dialog::backdrop { background:rgba(0,0,0,0.9); }
@@ -56,6 +56,27 @@ dialog img { max-width:96vw; max-height:92vh; cursor:zoom-out; }
 </div>
 </section>
 <section class="mb-16">
+<h2 class="text-2xl font-bold mb-6 flex items-center gap-4"><span class="h-1 w-10 bg-sky-500"></span> Architecture</h2>
+<div class="flex flex-col md:flex-row gap-3">
+<div class="card text-center flex-1"><i class="fa-solid fa-mobile-screen-button text-sky-400 text-xl mb-3"></i><h3 class="font-bold mb-1">React app</h3><p class="text-slate-400 text-xs">Hebrew RTL, desktop and mobile, 3D charts</p></div>
+<i class="fa-solid fa-arrow-right text-sky-400 self-center rotate-90 md:rotate-0"></i>
+<div class="card text-center flex-1"><i class="fa-solid fa-server text-sky-400 text-xl mb-3"></i><h3 class="font-bold mb-1">Hono on Workers</h3><p class="text-slate-400 text-xs">TypeScript API with a session check on every request</p></div>
+<i class="fa-solid fa-arrow-right text-sky-400 self-center rotate-90 md:rotate-0"></i>
+<div class="card text-center flex-1"><i class="fa-solid fa-database text-sky-400 text-xl mb-3"></i><h3 class="font-bold mb-1">D1 and R2</h3><p class="text-slate-400 text-xs">Records in SQL, documents in private storage</p></div>
+<i class="fa-solid fa-arrow-right text-sky-400 self-center rotate-90 md:rotate-0"></i>
+<div class="card text-center flex-1"><i class="fa-solid fa-microchip text-sky-400 text-xl mb-3"></i><h3 class="font-bold mb-1">Workers AI</h3><p class="text-slate-400 text-xs">Vision model that reads documents</p></div>
+</div>
+</section>
+<section class="mb-16">
+<h2 class="text-2xl font-bold mb-6 flex items-center gap-4"><span class="h-1 w-10 bg-sky-500"></span> Technical Decisions</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="card"><h3 class="font-bold mb-2">The model copies, the code decides</h3><p class="text-slate-400 text-sm leading-relaxed">The vision model returns a strict JSON schema. The code checks the sum against the lines it copied, and leaves the field empty when they disagree.</p></div>
+<div class="card"><h3 class="font-bold mb-2">A person approves every document</h3><p class="text-slate-400 text-sm leading-relaxed">Nothing read by AI is saved until the user reviews it next to the picture.</p></div>
+<div class="card"><h3 class="font-bold mb-2">Safe with two devices</h3><p class="text-slate-400 text-sm leading-relaxed">Each change is checked against a change log in one transaction, so a stale or double submit saves nothing.</p></div>
+<div class="card"><h3 class="font-bold mb-2">Money as integers</h3><p class="text-slate-400 text-sm leading-relaxed">Amounts are stored in agorot, the smallest unit, and every record keeps its own VAT rate.</p></div>
+</div>
+</section>
+<section class="mb-16">
 <h2 class="text-2xl font-bold mb-6 flex items-center gap-4"><span class="h-1 w-10 bg-sky-500"></span> Screens</h2>
 <div class="wide space-y-8">
 <figure class=""><button type="button" class="shot" aria-label="Enlarge: Dashboard: monthly revenue and profit"><img src="images/cds/dashboard.webp" alt="Dashboard: monthly revenue and profit" loading="lazy"></button><figcaption>Dashboard: monthly revenue and profit</figcaption></figure>
@@ -81,16 +102,12 @@ dialog img { max-width:96vw; max-height:92vh; cursor:zoom-out; }
 </ul>
 </section>
 <section class="mb-16">
-<h2 class="text-2xl font-bold mb-6 flex items-center gap-4"><span class="h-1 w-10 bg-sky-500"></span> Tech Stack</h2>
-<div class="flex flex-wrap gap-2">
-<span class="border border-slate-700 bg-slate-800 px-3 py-1.5 rounded-lg text-sm">TypeScript</span>
-<span class="border border-slate-700 bg-slate-800 px-3 py-1.5 rounded-lg text-sm">React</span>
-<span class="border border-slate-700 bg-slate-800 px-3 py-1.5 rounded-lg text-sm">Hono</span>
-<span class="border border-slate-700 bg-slate-800 px-3 py-1.5 rounded-lg text-sm">Cloudflare Workers</span>
-<span class="border border-slate-700 bg-slate-800 px-3 py-1.5 rounded-lg text-sm">D1</span>
-<span class="border border-slate-700 bg-slate-800 px-3 py-1.5 rounded-lg text-sm">R2</span>
-<span class="border border-slate-700 bg-slate-800 px-3 py-1.5 rounded-lg text-sm">Workers AI</span>
-<span class="border border-slate-700 bg-slate-800 px-3 py-1.5 rounded-lg text-sm">Claude Code</span>
+<h2 class="text-2xl font-bold mb-6 flex items-center gap-4"><span class="h-1 w-10 bg-sky-500"></span> Toolbox</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="card"><h3 class="font-bold text-sky-400 mb-3">AI</h3><div class="flex flex-wrap gap-2"><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">Workers AI</span><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">Qwen vision model</span><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">Structured JSON output</span></div></div>
+<div class="card"><h3 class="font-bold text-sky-400 mb-3">Backend</h3><div class="flex flex-wrap gap-2"><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">TypeScript</span><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">Hono</span><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">Cloudflare Workers</span><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">Durable Objects</span><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">D1 (SQLite)</span><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">R2</span><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">Cron Triggers</span></div></div>
+<div class="card"><h3 class="font-bold text-sky-400 mb-3">Frontend</h3><div class="flex flex-wrap gap-2"><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">React</span><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">Vite</span><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">Three.js</span><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">PDF.js</span><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">Hebrew RTL</span><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">Dark mode</span></div></div>
+<div class="card"><h3 class="font-bold text-sky-400 mb-3">Quality and workflow</h3><div class="flex flex-wrap gap-2"><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">Claude Code</span><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">Vitest</span><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">Playwright</span><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">Semgrep</span><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">Gitleaks</span></div></div>
 </div>
 </section>
 <footer class="text-center text-slate-600 text-sm border-t border-slate-800 pt-8">&copy; 2026 Adir Mamou &mdash; Data &amp; AI Portfolio</footer>

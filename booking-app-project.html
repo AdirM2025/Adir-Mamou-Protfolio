@@ -41,7 +41,7 @@ dialog img { max-width:96vw; max-height:92vh; cursor:zoom-out; }
 <h2 class="text-2xl font-bold mb-6 flex items-center gap-4"><span class="h-1 w-10 bg-sky-500"></span> The Problem</h2>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
 <div class="card"><h3 class="font-bold text-rose-400 mb-2">Before</h3><p class="text-slate-400 leading-relaxed">Every appointment was arranged by hand, taking 10 to 15 minutes of back and forth for each booking.</p></div>
-<div class="card"><h3 class="font-bold text-emerald-400 mb-2">After</h3><p class="text-slate-400 leading-relaxed">Clients choose a treatment and a free slot themselves. Confirmations, reminders and calendar sync are automated.</p></div>
+<div class="card"><h3 class="font-bold text-emerald-400 mb-2">After</h3><p class="text-slate-400 leading-relaxed">Clients choose a treatment and a free slot themselves. Calendar sync is automatic, and confirmations and reminders go out on WhatsApp in one tap.</p></div>
 </div>
 </section>
 <section class="mb-16">
@@ -53,6 +53,27 @@ dialog img { max-width:96vw; max-height:92vh; cursor:zoom-out; }
 <div class="card"><i class="fa-solid fa-clock text-sky-400 mb-3 text-xl"></i><h3 class="font-bold mb-2">Availability</h3><p class="text-slate-400 text-sm leading-relaxed">Weekly working hours, daily breaks, vacations and half days.</p></div>
 <div class="card"><i class="fa-solid fa-rotate text-sky-400 mb-3 text-xl"></i><h3 class="font-bold mb-2">Calendar sync</h3><p class="text-slate-400 text-sm leading-relaxed">Appointments sync with Google and iCloud calendars.</p></div>
 <div class="card"><i class="fa-solid fa-tags text-sky-400 mb-3 text-xl"></i><h3 class="font-bold mb-2">Price list and balances</h3><p class="text-slate-400 text-sm leading-relaxed">Treatment prices and durations, and tracking of open payments.</p></div>
+</div>
+</section>
+<section class="mb-16">
+<h2 class="text-2xl font-bold mb-6 flex items-center gap-4"><span class="h-1 w-10 bg-sky-500"></span> Architecture</h2>
+<div class="flex flex-col md:flex-row gap-3">
+<div class="card text-center flex-1"><i class="fa-solid fa-mobile-screen-button text-sky-400 text-xl mb-3"></i><h3 class="font-bold mb-1">Mobile web app</h3><p class="text-slate-400 text-xs">Client and owner screens, installable on the phone</p></div>
+<i class="fa-solid fa-arrow-right text-sky-400 self-center rotate-90 md:rotate-0"></i>
+<div class="card text-center flex-1"><i class="fa-solid fa-server text-sky-400 text-xl mb-3"></i><h3 class="font-bold mb-1">Cloudflare Worker</h3><p class="text-slate-400 text-xs">Booking API, admin area and a job every 10 minutes</p></div>
+<i class="fa-solid fa-arrow-right text-sky-400 self-center rotate-90 md:rotate-0"></i>
+<div class="card text-center flex-1"><i class="fa-solid fa-database text-sky-400 text-xl mb-3"></i><h3 class="font-bold mb-1">D1</h3><p class="text-slate-400 text-xs">Appointments, availability and settings</p></div>
+<i class="fa-solid fa-arrow-right text-sky-400 self-center rotate-90 md:rotate-0"></i>
+<div class="card text-center flex-1"><i class="fa-solid fa-calendar-days text-sky-400 text-xl mb-3"></i><h3 class="font-bold mb-1">Calendars and push</h3><p class="text-slate-400 text-xs">Google Calendar, calendar feeds and Web Push</p></div>
+</div>
+</section>
+<section class="mb-16">
+<h2 class="text-2xl font-bold mb-6 flex items-center gap-4"><span class="h-1 w-10 bg-sky-500"></span> Technical Decisions</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="card"><h3 class="font-bold mb-2">No double booking</h3><p class="text-slate-400 text-sm leading-relaxed">One conditional insert checks appointments, blocked time and external calendar events together, so two clients cannot take the same slot.</p></div>
+<div class="card"><h3 class="font-bold mb-2">Calendars in both directions</h3><p class="text-slate-400 text-sm leading-relaxed">Appointments sync to Google Calendar, and busy time from an external calendar closes those slots. Stored tokens are encrypted.</p></div>
+<div class="card"><h3 class="font-bold mb-2">Push without a library</h3><p class="text-slate-400 text-sm leading-relaxed">Web Push signing and encryption are written on the Web Crypto API.</p></div>
+<div class="card"><h3 class="font-bold mb-2">Housekeeping on a schedule</h3><p class="text-slate-400 text-sm leading-relaxed">A cron job syncs calendars, expires unanswered time proposals and cleans old data.</p></div>
 </div>
 </section>
 <section class="mb-16">
@@ -74,14 +95,12 @@ dialog img { max-width:96vw; max-height:92vh; cursor:zoom-out; }
 </ul>
 </section>
 <section class="mb-16">
-<h2 class="text-2xl font-bold mb-6 flex items-center gap-4"><span class="h-1 w-10 bg-sky-500"></span> Tech Stack</h2>
-<div class="flex flex-wrap gap-2">
-<span class="border border-slate-700 bg-slate-800 px-3 py-1.5 rounded-lg text-sm">JavaScript</span>
-<span class="border border-slate-700 bg-slate-800 px-3 py-1.5 rounded-lg text-sm">Cloudflare Workers</span>
-<span class="border border-slate-700 bg-slate-800 px-3 py-1.5 rounded-lg text-sm">D1</span>
-<span class="border border-slate-700 bg-slate-800 px-3 py-1.5 rounded-lg text-sm">Web Push</span>
-<span class="border border-slate-700 bg-slate-800 px-3 py-1.5 rounded-lg text-sm">Google / iCloud Calendar</span>
-<span class="border border-slate-700 bg-slate-800 px-3 py-1.5 rounded-lg text-sm">Claude Code</span>
+<h2 class="text-2xl font-bold mb-6 flex items-center gap-4"><span class="h-1 w-10 bg-sky-500"></span> Toolbox</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="card"><h3 class="font-bold text-sky-400 mb-3">Backend</h3><div class="flex flex-wrap gap-2"><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">JavaScript</span><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">Cloudflare Workers</span><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">D1 (SQLite)</span><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">Cron Triggers</span></div></div>
+<div class="card"><h3 class="font-bold text-sky-400 mb-3">Frontend</h3><div class="flex flex-wrap gap-2"><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">JavaScript</span><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">Web app manifest</span><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">Hebrew RTL</span></div></div>
+<div class="card"><h3 class="font-bold text-sky-400 mb-3">Integrations</h3><div class="flex flex-wrap gap-2"><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">Google Calendar API</span><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">iCalendar (ICS) feeds</span><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">Web Push</span><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">WhatsApp links</span></div></div>
+<div class="card"><h3 class="font-bold text-sky-400 mb-3">Workflow</h3><div class="flex flex-wrap gap-2"><span class="border border-slate-700 bg-slate-900 px-3 py-1.5 rounded-lg text-sm">Claude Code</span></div></div>
 </div>
 </section>
 <footer class="text-center text-slate-600 text-sm border-t border-slate-800 pt-8">&copy; 2026 Adir Mamou &mdash; Data &amp; AI Portfolio</footer>
