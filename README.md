@@ -21,6 +21,12 @@ AI Developer and Data Analyst who takes AI products from idea to production. Sin
 * **Overview:** Built from scratch with Claude Code. Users describe a dashboard in plain Hebrew or English and get it in 30-60 seconds instead of 4+ days. Used daily by 50+ people, from customer service to the CEO.
 * **Technical Details:** FastAPI, Next.js, Gemini SDK with RAG over approved query templates, MCP server, role-based access, n8n webhooks to the data warehouse. Live page: `omnidash-project.html`.
 
+### Personal AI Projects
+* **Construction Business Management System** (live): cut Excel work from a full workday to under an hour. TypeScript, React, Hono, Cloudflare Workers, D1, R2, Workers AI, Claude Code.
+* **Nail Studio Booking App** (live): 30+ appointments booked in its first month, with 24/7 self-booking and automated reminders. JavaScript, Cloudflare Workers, D1, Web Push, Claude Code.
+
+### Data & BI
+
 ### 1. Customer Success Management (CSM) Dashboard
 * **Overview:** Delivered a high-impact dashboard in Looker Studio, used daily by executive and operational leadership to drive strategy.
 * **Technical Details:** Designed the solution end-to-end using Data Lakes architecture, complex SQL stored procedures, and comprehensive data cleansing.
@@ -35,12 +41,6 @@ AI Developer and Data Analyst who takes AI products from idea to production. Sin
 * **Overview:** Built an executive-level dashboard to provide senior leadership with a clear view of proposals, conversions, and lead cycles (including a 19-day median lead lifetime).
 * **Technical Details:** Developed end-to-end using Data Lakes, complex SQL queries, and ETL workflows via SSIS.
 * **Impact:** Generated insights on lead performance and revenue potential to optimize sales processes.
-
----
-
-## 💡 Personal AI Projects
-* **Construction Business Management System** (live): cut Excel work from a full workday to under an hour. TypeScript, React, Hono, Cloudflare Workers, D1, R2, Workers AI, Claude Code.
-* **Nail Studio Booking App** (live): 30+ appointments booked in its first month, with 24/7 self-booking and automated reminders. JavaScript, Cloudflare Workers, D1, Web Push, Claude Code.
 
 ---
 
