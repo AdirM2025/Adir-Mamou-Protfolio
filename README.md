@@ -40,7 +40,7 @@ AI Developer and Data Analyst who takes AI products from idea to production. Sin
 
 ## 💡 Personal AI Projects
 * **Construction Business Management System** (live): cut Excel work from a full workday to under an hour. TypeScript, React, Hono, Cloudflare Workers, D1, R2, Workers AI, Claude Code.
-* **Nail Studio Booking App** (live): 30+ appointments booked in its first month, with 24/7 self-booking and calendar sync. JavaScript, Cloudflare Workers, D1, Web Push, Claude Code.
+* **Nail Studio Booking App** (live): 30+ appointments booked in its first month, with 24/7 self-booking and automated reminders. JavaScript, Cloudflare Workers, D1, Web Push, Claude Code.
 
 ---
 
