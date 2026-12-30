@@ -131,7 +131,7 @@
             <span class="text-slate-500 text-xs font-mono">2 files</span>
         </div>
 
-        <div class="flex gap-1">
+        <div class="flex flex-wrap gap-1">
             <button class="sql-tab active" onclick="switchTab(0)" id="tab-0">
                 <i class="fa-solid fa-eye text-sky-400 mr-1 text-xs"></i>View: CSM Dashboard
             </button>
@@ -141,7 +141,7 @@
         </div>
 
         <div class="code-wrapper">
-            <div class="flex items-center justify-between px-4 py-2 border-b border-slate-700/60 bg-slate-800/50">
+            <div class="flex flex-wrap items-center justify-between gap-2 px-4 py-2 border-b border-slate-700/60 bg-slate-800/50">
                 <span class="text-slate-400 text-xs font-mono" id="current-filename">View_For_CSM_DashBoard.sql</span>
                 <div class="flex gap-2">
                     <button class="copy-btn" onclick="copyCode()"><i class="fa-regular fa-copy text-xs"></i> Copy</button>

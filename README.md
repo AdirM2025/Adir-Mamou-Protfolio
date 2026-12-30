@@ -1,7 +1,7 @@
 # Hi there, I'm Adir Mamou 👋
 ### AI Developer & Data Analyst 
 
-Data Analyst and SQL Developer with 2 years of experience delivering valuable insights to optimize strategic business decisions. I specialize in managing large-scale datasets, building end-to-end ETL processes, and developing interactive BI dashboards to drive organizational efficiency. I am a proactive problem-solver with a strong ability to learn new technologies and deliver results in fast-paced environments.
+AI Developer and Data Analyst who takes AI products from idea to production. Single-handedly built and maintains **OmniDash**, a company-wide AI-powered BI platform used daily from customer service to the CEO, saving an estimated **$50K+ per year** in licensing. Builds AI agents and automations that save **80+ hours of manual work every month**. Hands-on with LLMs, RAG, MCP, n8n, Python, FastAPI, Next.js, SQL and Docker.
 
 ---
 
